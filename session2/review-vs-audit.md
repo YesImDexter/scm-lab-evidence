@@ -1,0 +1,1 @@
+A code review happens while code is being written: someone checks each change for bugs, readability and coding style. A configuration audit happens later and looks at the whole system, checking that the actual builds, settings and components match the approved baselines, standards and records.
